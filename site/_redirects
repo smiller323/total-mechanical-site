@@ -1,0 +1,6 @@
+/contact /#request 301
+/appointments /#request 301
+/services /#services 301
+/about /#about 301
+/store/* /#services 301
+/cart / 301
